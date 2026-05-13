@@ -1,0 +1,5 @@
+package_name: apache2
+service_name: apache2
+web_port: 80
+package_version: latest
+

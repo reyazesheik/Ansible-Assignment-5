@@ -1,0 +1,6 @@
+---
+
+- name: Restart Web Service
+  service:
+    name: "{{ service_name }}"
+    state: restarted
